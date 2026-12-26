@@ -20,19 +20,27 @@
 
 ## 객실별 시설과 최대 인원 / Rooms and maximum occupancy
 
-- [시그니처 스위트 / Signature Suite](https://mitasuya-nampo1.netlify.app/#room-signature): 기준 2인, 가족 최대 6인. 퀸 침대 3개, 전용 건식 사우나, 조적 욕조, 6인 식탁, 전자레인지, 빔프로젝터가 있습니다. Families of up to six can share this suite. It has three queen beds, a private dry sauna, a built-in soaking tub, a dining table for six, a microwave and a projector.
-- [디럭스 스파 트윈 / Deluxe Spa Twin](https://mitasuya-nampo1.netlify.app/#room-spa-twin): 최대 4인. 히노끼 나무 욕조는 이 객실에 있습니다. The hinoki wood bath is in the Deluxe Spa Twin, which has two queen beds for up to four guests.
-- [프리미어 사우나 / Premier Sauna](https://mitasuya-nampo1.netlify.app/#room-premier-sauna): 최대 2인. 전용 건식 사우나와 조적 욕조. Private dry sauna and built-in soaking tub for up to two guests.
-- [프리미어 사우나 트윈 / Premier Sauna Twin](https://mitasuya-nampo1.netlify.app/#room-sauna-twin): 최대 4인. 전용 건식 사우나와 조적 욕조. Two queen beds, private dry sauna and built-in soaking tub for up to four guests.
+- [시그니처 스위트 / Signature Suite](https://mitasuya-nampo1.netlify.app/rooms/signature-suite/): 기준 2인, 가족 최대 6인. 퀸 침대 3개, 전용 건식 사우나, 조적 욕조, 빔프로젝터, 75인치 TV, 6인 식탁, 전자레인지가 있습니다. Families of up to six can share this suite. It has three queen beds, a private dry sauna, a built-in soaking tub, a projector, a 75-inch TV, a dining table for six and a microwave.
+- [디럭스 스파 트윈 / Deluxe Spa Twin](https://mitasuya-nampo1.netlify.app/rooms/hinoki/): 최대 4인. 퀸 침대 2개, 히노끼 나무 욕조, 65인치 TV가 있습니다. The hinoki wood bath is in the Deluxe Spa Twin, which has two queen beds and a 65-inch TV for up to four guests.
+- [프리미어 사우나 / Premier Sauna](https://mitasuya-nampo1.netlify.app/rooms/premier-sauna/): 최대 2인. 퀸 침대 1개, 전용 건식 사우나, 조적 욕조, 빔프로젝터, 65인치 TV. One queen bed, private dry sauna, built-in soaking tub, projector and 65-inch TV for up to two guests.
+- [프리미어 사우나 트윈 / Premier Sauna Twin](https://mitasuya-nampo1.netlify.app/rooms/premier-sauna-twin/): 최대 4인. 퀸 침대 2개, 전용 건식 사우나, 조적 욕조, 65인치 TV. Two queen beds, private dry sauna, built-in soaking tub and 65-inch TV for up to four guests.
+- [디럭스 코믹 트윈 / Deluxe Comic Twin](https://mitasuya-nampo1.netlify.app/rooms/deluxe-comic-twin/): 최대 4인. 퀸 침대 2개, 조적 욕조, 만화책, 65인치 TV. Two queen beds, built-in soaking tub, comic books and 65-inch TV for up to four guests.
 - [객실 비교 / Room comparison](https://mitasuya-nampo1.netlify.app/#room-table): 욕조와 사우나는 객실 유형에 따라 다릅니다. Amenities vary by room type.
 - [예약 전 자주 묻는 질문 / Guest FAQ](https://mitasuya-nampo1.netlify.app/#faq): 기준 인원, 추가 인원, 주차, 체크인 안내. Check occupancy, extra guest charges, parking and arrival details.
 
-## 객실 상세 안내 / Room guides
+## 객실 상세 안내 / Room guides (9개 언어 지원 / Available in 9 languages)
 
-- [시그니처 스위트 · 가족 최대 6인, 건식 사우나와 조적 욕조](https://mitasuya-nampo1.netlify.app/rooms/signature-suite/)
-- [Signature Suite · Private dry sauna, built-in soaking tub and three queen beds for families of up to six](https://mitasuya-nampo1.netlify.app/en/rooms/signature-suite/)
-- [디럭스 스파 트윈 · 최대 4인, 히노끼 욕조와 퀸 침대 2개](https://mitasuya-nampo1.netlify.app/rooms/hinoki/)
-- [Deluxe Spa Twin · Hinoki wood bath and two queen beds for up to four guests](https://mitasuya-nampo1.netlify.app/en/rooms/hinoki/)
+- [프리미어 사우나 · 최대 2인, 건식 사우나·조적 욕조·빔프로젝터·65인치 TV](https://mitasuya-nampo1.netlify.app/rooms/premier-sauna/)
+- [Premier Sauna · Private dry sauna, built-in soaking tub, projector and 65-inch TV for up to two guests](https://mitasuya-nampo1.netlify.app/en/rooms/premier-sauna/)
+- [디럭스 스파 트윈 · 최대 4인, 히노끼 욕조·퀸 침대 2개·65인치 TV](https://mitasuya-nampo1.netlify.app/rooms/hinoki/)
+- [Deluxe Spa Twin · Hinoki wood bath, two queen beds and 65-inch TV for up to four guests](https://mitasuya-nampo1.netlify.app/en/rooms/hinoki/)
+- [디럭스 코믹 트윈 · 최대 4인, 조적 욕조·만화책·퀸 침대 2개·65인치 TV](https://mitasuya-nampo1.netlify.app/rooms/deluxe-comic-twin/)
+- [Deluxe Comic Twin · Built-in soaking tub, comic books, two queen beds and 65-inch TV for up to four guests](https://mitasuya-nampo1.netlify.app/en/rooms/deluxe-comic-twin/)
+- [프리미어 사우나 트윈 · 최대 4인, 건식 사우나·조적 욕조·퀸 침대 2개·65인치 TV](https://mitasuya-nampo1.netlify.app/rooms/premier-sauna-twin/)
+- [Premier Sauna Twin · Private dry sauna, built-in soaking tub, two queen beds and 65-inch TV for up to four guests](https://mitasuya-nampo1.netlify.app/en/rooms/premier-sauna-twin/)
+- [시그니처 스위트 · 가족 최대 6인, 건식 사우나·조적 욕조·75인치 TV·6인 식탁](https://mitasuya-nampo1.netlify.app/rooms/signature-suite/)
+- [Signature Suite · Private dry sauna, built-in soaking tub, 75-inch TV and three queen beds for families of up to six](https://mitasuya-nampo1.netlify.app/en/rooms/signature-suite/)
+- 다국어 객실 상세 URL 패턴 / Localized room guide URLs: /{en|ja|zh-hant|zh-hans|es|fr|ru|vi}/rooms/{premier-sauna|hinoki|deluxe-comic-twin|premier-sauna-twin|signature-suite}/
 
 ## 지점 안내 언어별 URL / Branch guides by language
 

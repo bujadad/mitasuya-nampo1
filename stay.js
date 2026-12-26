@@ -1,3 +1,15 @@
+const menu=document.querySelector('#langs');
+if(menu){
+ menu.addEventListener('click',e=>{
+  const active=e.target.closest('a[aria-current="page"]');
+  if(!active || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey)return;
+  e.preventDefault();
+  menu.open=false;
+  menu.querySelector('summary').focus();
+ });
+ document.addEventListener('click',e=>{if(!menu.contains(e.target)) menu.open=false});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape' && menu.open){menu.open=false;menu.querySelector('summary').focus()}});
+}
 // Preserve the guest's dates on a round trip through either room guide.
 if(document.body.hasAttribute('data-room-guide')){
  const stay=/^#~stay=(\d{4}-\d{2}-\d{2},\d{4}-\d{2}-\d{2},(?:[1-6]|family))$/.exec(location.hash);
@@ -16,16 +28,6 @@ function show(step){
  document.querySelector('.count i').style.width=(at+1)/3*100+'%';
 }
 document.querySelectorAll('[data-step]').forEach(b=>b.addEventListener('click',()=>show(Number(b.dataset.step))));
-const menu=document.querySelector('#langs');
-menu.addEventListener('click',e=>{
- const active=e.target.closest('a[aria-current="page"]');
- if(!active || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey)return;
- e.preventDefault();
- menu.open=false;
- menu.querySelector('summary').focus();
-});
-document.addEventListener('click',e=>{if(!menu.contains(e.target)) menu.open=false});
-document.addEventListener('keydown',e=>{if(e.key==='Escape' && menu.open){menu.open=false;menu.querySelector('summary').focus()}});
 let sx=0,sy=0;
 const cover=document.querySelector('.cover');
 cover.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
