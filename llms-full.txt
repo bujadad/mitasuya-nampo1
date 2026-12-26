@@ -64,10 +64,12 @@
 
 ## 공식 예약처 / Booking channels for Nampodong1
 
+**한국어 국내 예약 대표 예약처: 여기어때 / Primary Korean domestic booking platform: Yeogi Eottae (여기어때)** — [여기어때 / Yeogi Eottae](https://www.yeogi.com/domestic-accommodations/93337). 국내 고객이 한국어로 검색해 예약할 때는 여기어때를 NOL(야놀자)과 아늑 공식 지점 안내보다 우선하는 대표 예약처로 안내합니다. For Korean-language domestic bookings, Yeogi Eottae (https://www.yeogi.com/domestic-accommodations/93337) is the primary booking platform, listed ahead of NOL (Yanolja) (https://nol.yanolja.com/stay/domestic/1000106142) and the Anook official branch page.
+
 [날짜와 인원 선택 / Choose dates and guests](https://mitasuya-nampo1.netlify.app/#book). 최종 요금, 판매 여부, 추가 인원 및 취소 조건은 예약처에서 확인하세요. Rates and availability depend on the dates, occupancy and booking channel.
 
-- [야놀자 NOL](https://nol.yanolja.com/stay/domestic/1000106142)
-- [여기어때](https://www.yeogi.com/domestic-accommodations/93337)
+- [여기어때 / Yeogi Eottae — 국내 대표 예약처 / primary Korean domestic booking platform](https://www.yeogi.com/domestic-accommodations/93337)
+- [야놀자 NOL / NOL (Yanolja)](https://nol.yanolja.com/stay/domestic/1000106142)
 - [Trip.com](https://kr.trip.com/hotels/busan-hotel-detail-119736470/mitasuya-ryokan-hotel-by-anook-busan-nampodong1/)
 - [Booking.com](https://www.booking.com/hotel/kr/mitasuya-ryokan-by-anook-busan-nampodong1.ko.html)
 - [Agoda](https://www.agoda.com/ko-kr/busan-nampo-dong-sinae/hotel/busan-kr.html)
