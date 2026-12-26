@@ -1,3 +1,11 @@
+// Preserve the guest's dates on a round trip through either room guide.
+if(document.body.hasAttribute('data-room-guide')){
+ const stay=/^#~stay=(\d{4}-\d{2}-\d{2},\d{4}-\d{2}-\d{2},(?:[1-6]|family))$/.exec(location.hash);
+ document.querySelectorAll('a[data-stay]').forEach(link=>{
+  if(link.hasAttribute('data-picker'))link.hash='nampo-booking';
+  if(stay)link.hash=link.hash.slice(1)+'~stay='+stay[1];
+ });
+}else{
 const photos=[...document.querySelectorAll('.photos img')];
 let at=0;
 function show(step){
@@ -43,12 +51,13 @@ if(navigator.clipboard && navigator.clipboard.writeText){
  const day=(date,delta=0)=>new Date(date.getTime()+86400000*delta).toISOString().slice(0,10);
  const koreaToday=()=>day(new Date(Date.now()+32400000));
  const tomorrow=iso=>day(new Date(iso+'T00:00:00Z'),1);
- const targetLinks=[...document.querySelectorAll('a[href]')].filter(el=>[booking.dataset.nol,booking.dataset.yeogi].includes(el.href));
+ const channels=[booking.dataset.nol,booking.dataset.yeogi,booking.dataset.booking].filter(Boolean);
+ const targetLinks=[...document.querySelectorAll('a[href]')].filter(el=>channels.includes(el.href));
  const links=targetLinks.map(a=>[a,a.href]);
  const help=note.textContent;
  document.querySelectorAll('[data-quick]').forEach(el=>el.setAttribute('href','#nampo-booking'));
- // Only a language change needs to carry the selected stay. Keep in-page anchors intact.
- const local=[...menu.querySelectorAll('a[hreflang]:not([aria-current])')].map(a=>[a,a.getAttribute('href')]);
+ // Carry dates only across internal pages, never into ordinary in-page anchors.
+ const local=[...document.querySelectorAll('#langs a[hreflang]:not([aria-current]), a[data-room]')].map(a=>[a,a.getAttribute('href')]);
  const saved=/^#([a-z0-9-]*)~stay=(\d{4}-\d{2}-\d{2}),(\d{4}-\d{2}-\d{2}),([1-6]|family)$/.exec(location.hash);
  const initial=koreaToday();
  const defaults=[initial,tomorrow(initial),party.value].join(',');
@@ -79,11 +88,25 @@ if(navigator.clipboard && navigator.clipboard.writeText){
    link.setAttribute('rel','noopener noreferrer');
    link.setAttribute('aria-describedby','opens-tab');
    link.removeAttribute('aria-disabled');
-   const n=base===booking.dataset.nol,url=new URL(base);
-   if(n)url.searchParams.set('verticalCategory','PRODUCT_CATEGORY_KOREA_ACCOMMODATION');
-   url.searchParams.set(n?'checkInDate':'checkIn',arrive.value);
-   url.searchParams.set(n?'checkOutDate':'checkOut',depart.value);
-   if(party.value!=='family')url.searchParams.set(n?'adultCount':'personal',party.value);
+   const url=new URL(base);
+   const adults=party.value!=='family';
+   if(base===booking.dataset.booking){
+    // Start with the localized hotel URL so the original lang parameter survives.
+    url.searchParams.set('checkin',arrive.value);
+    url.searchParams.set('checkout',depart.value);
+    url.searchParams.set('no_rooms','1');
+    if(adults){
+     url.searchParams.set('group_adults',party.value);
+     url.searchParams.set('group_children','0');
+    }
+    // With children, the guest specifies counts and ages on Booking.com.
+   }else{
+    const n=base===booking.dataset.nol;
+    if(n)url.searchParams.set('verticalCategory','PRODUCT_CATEGORY_KOREA_ACCOMMODATION');
+    url.searchParams.set(n?'checkInDate':'checkIn',arrive.value);
+    url.searchParams.set(n?'checkOutDate':'checkOut',depart.value);
+    if(adults)url.searchParams.set(n?'adultCount':'personal',party.value);
+   }
    link.href=url.href;
   }
   return ready;
@@ -145,3 +168,4 @@ if(navigator.clipboard && navigator.clipboard.writeText){
   }catch{msg.textContent=addressBtn.dataset.fail}
  });
 })();
+}

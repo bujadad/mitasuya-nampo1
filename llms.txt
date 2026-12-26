@@ -27,6 +27,13 @@
 - [객실 비교 / Room comparison](https://mitasuya-nampo1.netlify.app/#room-table): 욕조와 사우나는 객실 유형에 따라 다릅니다. Amenities vary by room type.
 - [예약 전 자주 묻는 질문 / Guest FAQ](https://mitasuya-nampo1.netlify.app/#faq): 기준 인원, 추가 인원, 주차, 체크인 안내. Check occupancy, extra guest charges, parking and arrival details.
 
+## 객실 상세 안내 / Room guides
+
+- [시그니처 스위트 · 가족 최대 6인, 건식 사우나와 조적 욕조](https://mitasuya-nampo1.netlify.app/rooms/signature-suite/)
+- [Signature Suite · Private dry sauna, built-in soaking tub and three queen beds for families of up to six](https://mitasuya-nampo1.netlify.app/en/rooms/signature-suite/)
+- [디럭스 스파 트윈 · 최대 4인, 히노끼 욕조와 퀸 침대 2개](https://mitasuya-nampo1.netlify.app/rooms/hinoki/)
+- [Deluxe Spa Twin · Hinoki wood bath and two queen beds for up to four guests](https://mitasuya-nampo1.netlify.app/en/rooms/hinoki/)
+
 ## 지점 안내 언어별 URL / Branch guides by language
 
 - [한국어](https://mitasuya-nampo1.netlify.app/)
