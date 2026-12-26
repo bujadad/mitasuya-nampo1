@@ -252,4 +252,4 @@ footer.shell{flex-wrap:wrap;row-gap:30px}
 }
 
 /* Korean booking: Yeogi Eottae is the primary domestic channel. */
-.stay-grid a.yeogi-primary{background:var(--brass);border-color:var(--brass)}.stay-grid a.yeogi-primary:hover{background:#6e4526}.channels a.yeogi-primary{background:#f6ecdd;border-color:#a7815d;font-weight:700}.room-info aside .room-book{margin-top:1.1rem}.room-info aside .room-book .btn{background:#28251e;color:#fffefa;width:100%}
+.stay-grid a.yeogi-primary{background:var(--brass);border-color:var(--brass)}.stay-grid a.yeogi-primary:hover{background:#6e4526}.channels a.yeogi-primary,.channels a.yeogi-primary:visited,.channels a.yeogi-primary:hover,.channels a.yeogi-primary:focus,.channels a.yeogi-primary:focus-visible{background:#f6ecdd;border-color:#a7815d;color:var(--ink);font-weight:700}.room-info aside .room-book{margin-top:1.1rem}.room-info aside .room-book .btn{background:#28251e;color:#fffefa;width:100%}
