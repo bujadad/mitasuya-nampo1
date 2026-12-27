@@ -54,8 +54,10 @@ if(navigator.clipboard && navigator.clipboard.writeText){
  const koreaToday=()=>day(new Date(Date.now()+32400000));
  const tomorrow=iso=>day(new Date(iso+'T00:00:00Z'),1);
  const channels=[booking.dataset.nol,booking.dataset.yeogi,booking.dataset.booking].filter(Boolean);
- // Property details stay available even when the selected dates are invalid.
- const targetLinks=[...document.querySelectorAll('a[href]:not([data-stay-info])')].filter(el=>channels.includes(el.href));
+ const canonicalYeogi='https://www.yeogi.com/domestic-accommodations/93337';
+ // Keep canonical Yeogi URLs and property-detail links out of date/guest rewriting.
+ const keepCanonical=el=>el.hasAttribute('data-stay-info')||el.getAttribute('data-keep-canonical')==='true'||(el.closest('#booking-sites')&&(el.getAttribute('href')||'').split('?')[0]===canonicalYeogi);
+ const targetLinks=[...document.querySelectorAll('a[href]')].filter(el=>!keepCanonical(el)&&channels.includes(el.href));
  const links=targetLinks.map(a=>[a,a.href]);
  const help=note.textContent;
  document.querySelectorAll('[data-quick]').forEach(el=>el.setAttribute('href','#nampo-booking'));
