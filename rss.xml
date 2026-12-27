@@ -5,7 +5,7 @@
     <link>https://mitasuya-nampo1.netlify.app/</link>
     <description>부산 자갈치역 1번 출구 166m, 미타스야 료칸 호텔 by 아늑 부산 남포동1호점의 숙소 안내와 객실별 침대·주요 시설 안내입니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 27 Dec 2026 19:50:32 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 20:45:47 +0900</lastBuildDate>
     <atom:link href="https://mitasuya-nampo1.netlify.app/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>미타스야 료칸 호텔 by 아늑 부산 남포동1호점 | 미타스야료칸 남포동</title>
@@ -60,6 +60,14 @@
       <pubDate>Sun, 27 Dec 2026 07:30:00 +0900</pubDate>
       <guid isPermaLink="true">https://mitasuya-nampo1.netlify.app/rooms/signature-suite/</guid>
       <enclosure url="https://mitasuya-nampo1.netlify.app/images/rooms/signature-suite/01.jpg" type="image/jpeg" length="82898"/>
+    </item>
+    <item>
+      <title>미타스야료칸 남포동 1호점·2호점 구분 | 주소와 예약처 이름 비교</title>
+      <link>https://mitasuya-nampo1.netlify.app/guide/nampodong-1-2/</link>
+      <description>미타스야료칸 남포동1호점은 부산 서구 구덕로114번길 28, 2호점은 구덕로114번길 30에 있습니다. 예약처 이름, 입구 표식, 체크인 장소를 비교해 보세요.</description>
+      <category>숙소 안내</category>
+      <pubDate>Sun, 27 Dec 2026 20:45:47 +0900</pubDate>
+      <guid isPermaLink="true">https://mitasuya-nampo1.netlify.app/guide/nampodong-1-2/</guid>
     </item>
   </channel>
 </rss>
