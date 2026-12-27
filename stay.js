@@ -54,7 +54,8 @@ if(navigator.clipboard && navigator.clipboard.writeText){
  const koreaToday=()=>day(new Date(Date.now()+32400000));
  const tomorrow=iso=>day(new Date(iso+'T00:00:00Z'),1);
  const channels=[booking.dataset.nol,booking.dataset.yeogi,booking.dataset.booking].filter(Boolean);
- const targetLinks=[...document.querySelectorAll('a[href]')].filter(el=>channels.includes(el.href));
+ // Property details stay available even when the selected dates are invalid.
+ const targetLinks=[...document.querySelectorAll('a[href]:not([data-stay-info])')].filter(el=>channels.includes(el.href));
  const links=targetLinks.map(a=>[a,a.href]);
  const help=note.textContent;
  document.querySelectorAll('[data-quick]').forEach(el=>el.setAttribute('href','#nampo-booking'));
