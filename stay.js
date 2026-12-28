@@ -62,7 +62,7 @@ if(navigator.clipboard && navigator.clipboard.writeText){
  const help=note.textContent;
  document.querySelectorAll('[data-quick]').forEach(el=>el.setAttribute('href','#nampo-booking'));
  // Carry dates only across internal pages, never into ordinary in-page anchors.
- const local=[...document.querySelectorAll('#langs a[hreflang]:not([aria-current]), a[data-room]')].map(a=>[a,a.getAttribute('href')]);
+ const local=[...document.querySelectorAll('#langs a[hreflang]:not([aria-current]), .site-map a[hreflang]:not([aria-current]), a[data-room]')].map(a=>[a,a.getAttribute('href')]);
  const saved=/^#([a-z0-9-]*)~stay=(\d{4}-\d{2}-\d{2}),(\d{4}-\d{2}-\d{2}),([1-6]|family)$/.exec(location.hash);
  const initial=koreaToday();
  const defaults=[initial,tomorrow(initial),party.value].join(',');
