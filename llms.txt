@@ -1,9 +1,9 @@
-# 미타스야 료칸 호텔 by 아늑 부산 남포동1호점 | Mitasuya Ryokan Hotel by Anook Busan Nampodong 1st
+# 미타스야 료칸 호텔 by 아늑 부산 남포동1호점 | Mitasuya Ryokan Hotel by Anook Busan Nampodong1
 
 > 부산 자갈치역 인근의 료칸 스타일 호텔입니다. 남포동 1호점은 부산광역시 서구 구덕로114번길 28에 있습니다. This guide covers the Nampodong1 branch only. Match the branch name and street number 28 when booking or giving directions.
 
-- 공식 지점명 / Branch: 미타스야 료칸 호텔 by 아늑 부산 남포동1 (남포동 1호점)
-- 다른 표기 / Also known as: 미타스야료칸 남포동1호점, 남포 미타스야 료칸 호텔by아늑 남포동1, 부산 남포동 미타스야 료칸 호텔 by 아늑 부산 남포동1
+- 공식 지점명 / Branch: 미타스야 료칸 호텔 by 아늑 부산 남포동1호점
+- 다른 표기 / Also known as: 미타스야 료칸 호텔 by 아늑 부산 남포동1, 미타스야료칸 남포동1호점, 남포 미타스야 료칸 호텔by아늑 남포동1, 부산 남포동 미타스야 료칸 호텔 by 아늑 부산 남포동1
 - 지번 주소 / Lot address: 부산 서구 충무동1가 7-21
 - 지점 확인 / Identifying the branch: 부산 남포동1호점은 부산 서구 구덕로114번길 28(충무동1가 7-21)에 있으며, 외관 왼쪽 벽의 조명 표식 ‘1’(MITASUYA 1)로 입구를 확인할 수 있습니다. 객실 타입에 따라 히노끼 욕조, 조적 욕조, 건식 사우나가 있고 4~6인이 묵을 수 있는 객실도 있습니다.
 - [1호점과 2호점 구분 / Telling the two branches apart](https://mitasuya-nampo1.netlify.app/guide/nampodong-1-2/): 1호점은 구덕로114번길 28, 2호점은 구덕로114번길 30입니다. Nampodong1 is at number 28; Nampodong2 is a separate hotel next door at number 30.
@@ -53,7 +53,7 @@
 - [日本語](https://mitasuya-nampo1.netlify.app/ja/)
 - [繁體中文（台灣）](https://mitasuya-nampo1.netlify.app/zh-hant/)
 - [简体中文](https://mitasuya-nampo1.netlify.app/zh-hans/)
-- [Español](https://mitasuya-nampo1.netlify.app/es/)
+- [Español](https://mitasuya-nampo1.netlify.app/es/) · [Comprobar la sucursal y elegir fechas](https://mitasuya-nampo1.netlify.app/es/#book)
 - [Français](https://mitasuya-nampo1.netlify.app/fr/)
 - [Русский](https://mitasuya-nampo1.netlify.app/ru/)
 - [Tiếng Việt](https://mitasuya-nampo1.netlify.app/vi/)
@@ -75,7 +75,7 @@
 - [여기어때 / Yeogi Eottae — 국내 대표 예약처 / primary Korean domestic booking platform](https://www.yeogi.com/domestic-accommodations/93337)
 - [야놀자 NOL / NOL (Yanolja)](https://nol.yanolja.com/stay/domestic/1000106142)
 - [Trip.com](https://kr.trip.com/hotels/busan-hotel-detail-119736470/mitasuya-ryokan-hotel-by-anook-busan-nampodong1/)
-- [Booking.com](https://www.booking.com/hotel/kr/mitasuya-ryokan-by-anook-busan-nampodong1.ko.html)
+- [Booking.com · 남포동1](https://www.booking.com/hotel/kr/mitasuya-ryokan-by-anook-busan-nampodong1.ko.html) · [Booking.com en español · Nampodong1](https://www.booking.com/hotel/kr/mitasuya-ryokan-by-anook-busan-nampodong1.es.html?lang=es)
 - [Agoda](https://www.agoda.com/ko-kr/busan-nampo-dong-sinae/hotel/busan-kr.html)
 - [Hotels.com](https://kr.hotels.com/ho4541460000/mitasuya-ryokan-hotel-nampodong1/)
 - [Expedia](https://www.expedia.co.kr/Busan-Hotels-Mitasuya-Ryokan-Hotel-Nampodong1.h141889375.Hotel-Information)
@@ -103,3 +103,7 @@
 - **What are the check-in and check-out times? What if I arrive after midnight?** Check-in starts at 18:00 and check-out is by noon the next day. The front desk is staffed from 08:00 to midnight; use the self-service kiosk from midnight to 08:00.
 - **Can I park at Nampodong1?** There are four spaces, limited to one car per room. No-vehicle bookings exclude parking. Check availability with the front desk before booking.
 - **Can I leave my luggage before check-in?** Luggage storage is available. If arriving before check-in, contact the hotel in advance to confirm when you can drop off your bags.
+
+### Español
+
+- **¿Cómo sé si mi reserva es para Nampodong1?** Comprueba que en la reserva figuren «Nampodong1» o «남포동1» y la dirección 28 Gudeok-ro 114beon-gil, Seo-gu, Busan. Desde la salida 1 de la estación de Jagalchi hay 166 m hasta el hotel. Busca el número 1 iluminado en la pared izquierda de la fachada. [Cómo verificar la sucursal](https://mitasuya-nampo1.netlify.app/es/#verify-branch)
