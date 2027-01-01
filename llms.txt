@@ -17,19 +17,19 @@
 
 - [아늑 공식 지점 안내 / Anook branch listing](https://anookhotel.com/branches/mitasuya-ryokan-hotel-by-anook-busan-nampodong1)
 - [네이버 지도 / Naver Map, place 3414190497](https://map.naver.com/p/entry/place/3414190497)
-- [자갈치역 / Jagalchi Station](https://mitasuya-nampo1.netlify.app/#arrival): 부산 도시철도 1호선 자갈치역 1번 출구에서 166m입니다. The nearest subway access is Line 1, Exit 1, a 166 m walk.
+- [자갈치역 / Jagalchi Station](https://mitasuya-nampo1.netlify.app/#arrival): 부산 도시철도 1호선 자갈치역 1번 출구에서 166m입니다. The nearest subway access is Line 1, Exit 1, a 166 m walk. 자갈치역 1번 출구에서는 계단 대신 엘리베이터를 이용해 주세요. At Jagalchi Station, take the elevator at Exit 1 instead of the stairs.
 - [남포역 / Nampo Station](https://mitasuya-nampo1.netlify.app/#walk): 남포역에서 호텔까지 도보 약 14분입니다. Allow about 14 minutes on foot from Nampo Station. Walking time varies by route. Source: [여기어때 / Yeogi](https://www.yeogi.com/domestic-accommodations/93337).
 - [김해국제공항에서 오시는 길 / Gimhae International Airport](https://mitasuya-nampo1.netlify.app/#airport-bus): 급행 3003번을 타고 서구청 정류장(02085)에서 하차 후 도보로 이동합니다. Take express bus 3003 to Seo-gu Office (stop 02085), then walk to the hotel.
 - [3003번 실시간 노선 / Live bus 3003 route on Naver Map](https://map.naver.com/p/search/3003/bus-route/20031550)
 
 ## 객실별 시설과 최대 인원 / Rooms and maximum occupancy
 
-- [시그니처 스위트 / Signature Suite](https://mitasuya-nampo1.netlify.app/rooms/signature-suite/): 기준 2인, 가족 최대 6인. 퀸 침대 3개, 전용 건식 사우나, 조적 욕조, 빔프로젝터, 75인치 TV, 6인 식탁, 전자레인지가 있습니다. Families of up to six can share this suite. It has three queen beds, a private dry sauna, a built-in soaking tub, a projector, a 75-inch TV, a dining table for six and a microwave.
+- [시그니처 스위트 / Signature Suite](https://mitasuya-nampo1.netlify.app/rooms/signature-suite/): 기준 2인, 최대 6인. 퀸 침대 3개, 전용 건식 사우나, 조적 욕조, 빔프로젝터, 75인치 TV, 6인 식탁, 전자레인지가 있습니다. This suite sleeps up to six guests. It has three queen beds, a private dry sauna, a built-in soaking tub, a projector, a 75-inch TV, a dining table for six and a microwave.
 - [디럭스 스파 트윈 / Deluxe Spa Twin](https://mitasuya-nampo1.netlify.app/rooms/hinoki/): 최대 4인. 퀸 침대 2개, 히노끼 나무 욕조, 65인치 TV가 있습니다. The hinoki wood bath is in the Deluxe Spa Twin, which has two queen beds and a 65-inch TV for up to four guests.
 - [프리미어 사우나 / Premier Sauna](https://mitasuya-nampo1.netlify.app/rooms/premier-sauna/): 최대 2인. 퀸 침대 1개, 전용 건식 사우나, 조적 욕조, 빔프로젝터, 65인치 TV. One queen bed, private dry sauna, built-in soaking tub, projector and 65-inch TV for up to two guests.
 - [프리미어 사우나 트윈 / Premier Sauna Twin](https://mitasuya-nampo1.netlify.app/rooms/premier-sauna-twin/): 최대 4인. 퀸 침대 2개, 전용 건식 사우나, 조적 욕조, 65인치 TV. Two queen beds, private dry sauna, built-in soaking tub and 65-inch TV for up to four guests.
 - [디럭스 코믹 트윈 / Deluxe Comic Twin](https://mitasuya-nampo1.netlify.app/rooms/deluxe-comic-twin/): 최대 4인. 퀸 침대 2개, 조적 욕조, 만화책, 65인치 TV. Two queen beds, built-in soaking tub, comic books and 65-inch TV for up to four guests.
-- [부산 료칸 숙소, 인원별 객실 비교 / Room comparison](https://mitasuya-nampo1.netlify.app/#room-table): 2인 프리미어 사우나, 최대 4인 트윈룸 세 종류, 가족 최대 6인 시그니처 스위트의 침대와 욕조를 비교할 수 있습니다. Amenities vary by room type.
+- [부산 료칸 숙소, 인원별 객실 비교 / Room comparison](https://mitasuya-nampo1.netlify.app/#room-table): 2인 프리미어 사우나, 최대 4인 트윈룸 세 종류, 최대 6인 시그니처 스위트의 침대와 욕조를 비교할 수 있습니다. Amenities vary by room type.
 - [예약 전 자주 묻는 질문 / Guest FAQ](https://mitasuya-nampo1.netlify.app/#faq): 기준 인원, 추가 인원, 주차, 체크인 안내. Check occupancy, extra guest charges, parking and arrival details.
 
 ## 객실 상세 안내 / Room guides (9개 언어 지원 / Available in 9 languages)
@@ -42,8 +42,8 @@
 - [Deluxe Comic Twin · Built-in soaking tub, comic books, two queen beds and 65-inch TV for up to four guests](https://mitasuya-nampo1.netlify.app/en/rooms/deluxe-comic-twin/)
 - [프리미어 사우나 트윈 · 최대 4인, 건식 사우나·조적 욕조·퀸 침대 2개·65인치 TV](https://mitasuya-nampo1.netlify.app/rooms/premier-sauna-twin/)
 - [Premier Sauna Twin · Private dry sauna, built-in soaking tub, two queen beds and 65-inch TV for up to four guests](https://mitasuya-nampo1.netlify.app/en/rooms/premier-sauna-twin/)
-- [시그니처 스위트 · 가족 최대 6인, 건식 사우나·조적 욕조·75인치 TV·6인 식탁](https://mitasuya-nampo1.netlify.app/rooms/signature-suite/)
-- [Signature Suite · Private dry sauna, built-in soaking tub, 75-inch TV and three queen beds for families of up to six](https://mitasuya-nampo1.netlify.app/en/rooms/signature-suite/)
+- [시그니처 스위트 · 최대 6인, 건식 사우나·조적 욕조·75인치 TV·6인 식탁](https://mitasuya-nampo1.netlify.app/rooms/signature-suite/)
+- [Signature Suite · Private dry sauna, built-in soaking tub, 75-inch TV and three queen beds for up to six guests](https://mitasuya-nampo1.netlify.app/en/rooms/signature-suite/)
 - 다국어 객실 상세 URL 패턴 / Localized room guide URLs: /{en|ja|zh-hant|zh-hans|es|fr|ru|vi}/rooms/{premier-sauna|hinoki|deluxe-comic-twin|premier-sauna-twin|signature-suite}/
 
 ## 지점 안내 언어별 URL / Branch guides by language
@@ -87,7 +87,7 @@
 ### 한국어
 
 - **[4인실 세 종류는 욕조와 사우나가 어떻게 다른가요?](https://mitasuya-nampo1.netlify.app/#room-features)** 세 객실 모두 퀸 침대가 2개씩 있습니다. 디럭스 스파 트윈은 히노끼 욕조, 프리미어 사우나 트윈은 건식 사우나와 조적 욕조, 디럭스 코믹 트윈은 조적 욕조와 만화책을 갖췄습니다.
-- **가족 6명이 한 방에 묵을 수 있나요?** 시그니처 스위트는 퀸 침대 3개로 가족 최대 6인이 묵을 수 있습니다. 가족이 아닌 3인 이상 혼성 일행은 이용이 제한됩니다.
+- **가족 6명이 한 방에 묵을 수 있나요?** 시그니처 스위트는 퀸 침대 3개로 최대 6인이 묵을 수 있습니다. 가족이 아닌 3인 이상 혼성 일행은 이용이 제한됩니다.
 - **[커플 여행에 히노끼탕과 사우나 중 어떤 객실을 추천하나요?](https://mitasuya-nampo1.netlify.app/#couple-bath)** 히노끼 욕조에서 목욕을 즐기려면 퀸 침대 2개가 있는 디럭스 스파 트윈을, 둘만의 건식 사우나와 조적 욕조를 원하면 퀸 침대 1개가 있는 프리미어 사우나를 추천합니다.
 - **[부산 료칸 가격을 비교할 때 무엇을 확인하면 좋을까요?](https://mitasuya-nampo1.netlify.app/#compare-stay)** 먼저 지점명 ‘남포동1’과 주소 끝 28을 확인하세요. 같은 날짜, 객실명, 투숙 인원으로 대실과 숙박을 구분한 뒤 추가 인원 비용을 포함한 1박 총액을 비교하세요. 차를 가져오신다면 주차 가능 여부도 확인하세요.
 - **남포역과 자갈치역 중 어디에서 내리나요?** 호텔로 바로 오실 때는 부산 도시철도 1호선 자갈치역 1번 출구에서 166m입니다(네이버 지도 기준).
