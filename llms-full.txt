@@ -18,6 +18,7 @@
 - [아늑 공식 지점 안내 / Anook branch listing](https://anookhotel.com/branches/mitasuya-ryokan-hotel-by-anook-busan-nampodong1)
 - [네이버 지도 / Naver Map, place 3414190497](https://map.naver.com/p/entry/place/3414190497)
 - [자갈치역 / Jagalchi Station](https://mitasuya-nampo1.netlify.app/#arrival): 부산 도시철도 1호선 자갈치역 1번 출구에서 166m입니다. The nearest subway access is Line 1, Exit 1, a 166 m walk.
+- [자갈치시장과 남포동 산책 / Jagalchi Market and Nampo](https://mitasuya-nampo1.netlify.app/#walk) 미타스야 남포동1호점에 먼저 가려면 자갈치역 1번 출구로 나오세요. 호텔까지 166m입니다. 자갈치시장부터 둘러보려면 자갈치역 10번 출구나 남포역 2번 출구를 이용하세요. For the hotel use Jagalchi Exit 1. For the market use Jagalchi Exit 10 or Nampo Exit 2. [Visit Busan](https://www.visitbusan.net/index.do?contentsSid=22&lang_cd=ko&uc_seq=412)
 - [남포역 / Nampo Station](https://mitasuya-nampo1.netlify.app/#walk): 남포역에서 호텔까지 도보 약 14분입니다. Allow about 14 minutes on foot from Nampo Station. Walking time varies by route. Source: [여기어때 / Yeogi](https://www.yeogi.com/domestic-accommodations/93337).
 - [김해국제공항에서 오시는 길 / Gimhae International Airport](https://mitasuya-nampo1.netlify.app/#airport-bus): 급행 3003번을 타고 서구청 정류장(02085)에서 하차 후 도보로 이동합니다. Take express bus 3003 to Seo-gu Office (stop 02085), then walk to the hotel.
 - [3003번 실시간 노선 / Live bus 3003 route on Naver Map](https://map.naver.com/p/search/3003/bus-route/20031550)
@@ -88,13 +89,13 @@
 
 ### 한국어 (ko) — [FAQ](https://mitasuya-nampo1.netlify.app/#faq)
 
-- **[가족 6명이 한 방에 묵을 수 있나요?](https://mitasuya-nampo1.netlify.app/#family-room)** — 시그니처 스위트는 퀸 침대 3개로 최대 6인까지 가능합니다. 가족이 아닌 3인 이상 혼성 일행은 이용이 제한됩니다. 아동을 포함한 실제 인원으로 요금과 조건을 확인해 주세요.
+- **[남포동에서 가족 6명이 한 방에 묵을 수 있나요?](https://mitasuya-nampo1.netlify.app/#family-room)** — 미타스야 남포동1호점의 시그니처 스위트에는 퀸 침대가 3개 있어 최대 6명이 함께 묵을 수 있습니다. 기준 인원은 2명입니다. 아동을 포함한 실제 인원으로 요금을 확인하세요. 가족이 아닌 3인 이상 혼성 일행은 이용이 제한됩니다.
 - **[4인실 세 종류는 욕조와 사우나가 어떻게 다른가요?](https://mitasuya-nampo1.netlify.app/#room-features)** — 세 객실 모두 퀸 침대가 2개씩 있습니다. 디럭스 스파 트윈은 히노끼 욕조, 프리미어 사우나 트윈은 건식 사우나와 조적 욕조, 디럭스 코믹 트윈은 조적 욕조와 만화책을 갖췄습니다.
 - **[커플 여행에 히노끼탕과 사우나 중 어떤 객실을 추천하나요?](https://mitasuya-nampo1.netlify.app/#couple-bath)** — 히노끼 욕조에서 목욕을 즐기려면 퀸 침대 2개가 있는 디럭스 스파 트윈을, 둘만의 건식 사우나와 조적 욕조를 원하면 퀸 침대 1개가 있는 프리미어 사우나를 추천합니다.
 - **[시그니처 스위트에 가족 6명이 묵으면 기본요금으로 이용할 수 있나요?](https://mitasuya-nampo1.netlify.app/#suite-rate)** — 시그니처 스위트는 기준 2인, 최대 6인입니다. 추가 침구는 제공되지 않습니다. 아동을 포함한 인원과 날짜를 입력해 예약처에서 추가 인원 조건과 최종 금액을 확인하세요. 여기어때 1호점 안내 ↗
-- **[자갈치시장 근처에서 아이와 저녁을 먹고 숙소에서 쉬려면 어떤 방이 좋을까요?](https://mitasuya-nampo1.netlify.app/#family-evening)** — 시그니처 스위트에는 6인 식탁과 전자레인지가 있어 포장 음식을 함께 먹기 좋습니다. 객실 안에 조적 욕조와 건식 사우나가 있고, 빔프로젝터와 75인치 TV도 갖췄습니다.
-- **[남포역과 자갈치역 중 어디에서 내리나요?](https://mitasuya-nampo1.netlify.app/#metro-stop)** — 호텔로 바로 오시면 부산 도시철도 1호선 자갈치역 1번 출구가 가깝습니다. 네이버 지도 기준 출구에서 166m입니다. 남포역은 광복로를 먼저 둘러볼 때 편리합니다. 자갈치역 1번 출구에서는 계단 대신 엘리베이터를 이용해 주세요.
-- **[미타스야료칸 남포동1호점은 어디에 있고, 어떻게 찾나요?](https://mitasuya-nampo1.netlify.app/#verify-branch)** — 미타스야료칸 남포동1호점은 부산 서구 구덕로114번길 28(충무동1가 7-21)에 있습니다. 예약 확인서에서 숙소명 끝의 ‘남포동1’ 또는 ‘남포동1호점’과 주소를 함께 확인하세요. 도착하시면 외관 왼쪽 벽의 조명 표식 ‘1’(MITASUYA 1)을 찾아 주세요. 택시를 타실 때는 아래 지도에서 한글 주소를 복사해 기사님께 보여 주세요.
+- **[자갈치시장에 다녀와서 가족이 함께 식사하기 좋은 객실은 어디인가요?](https://mitasuya-nampo1.netlify.app/#family-evening)** — 시그니처 스위트에는 6인 식탁과 전자레인지가 있어 시장에서 포장해 온 음식을 데워 함께 먹을 수 있습니다. 객실 안에 조적 욕조와 건식 사우나가 있고, 빔프로젝터와 75인치 TV도 갖췄습니다.
+- **[자갈치역에서 호텔과 자갈치시장은 각각 몇 번 출구인가요?](https://mitasuya-nampo1.netlify.app/#metro-stop)** — 호텔에 오실 때는 자갈치역 1번 출구의 엘리베이터를 이용하세요. 네이버 지도 기준으로 출구에서 호텔까지 166m입니다. 자갈치시장을 먼저 방문하신다면 자갈치역 10번 출구나 남포역 2번 출구로 나오세요.
+- **[남포동1호점인데 지도에는 왜 서구 충무동으로 나오나요?](https://mitasuya-nampo1.netlify.app/#verify-branch)** — 남포동1은 지점명입니다. 미타스야 료칸 호텔 by 아늑 부산 남포동1의 도로명 주소는 부산 서구 구덕로114번길 28, 지번은 충무동1가 7-21입니다. 예약 확인서에서 ‘남포동1’과 28번지를 함께 확인하세요. 입구 왼쪽 벽에는 조명 표식 ‘1’(MITASUYA 1)이 있습니다. Google 호텔에서 남포동1 확인 ↗
 - **[부산 료칸 가격을 비교할 때 무엇을 확인하면 좋을까요?](https://mitasuya-nampo1.netlify.app/#compare-stay)** — 먼저 지점명 ‘남포동1’과 주소 끝 28을 확인하세요. 같은 날짜, 객실명, 투숙 인원으로 대실과 숙박을 구분한 뒤 추가 인원 비용을 포함한 1박 총액을 비교하세요. 차를 가져오신다면 주차 가능 여부도 확인하세요.
 - **[여기어때와 야놀자에서 남포동 1호점을 어떻게 찾나요?](https://mitasuya-nampo1.netlify.app/#booking-sites)** — 여기어때에서는 ‘남포 미타스야 료칸 호텔by아늑 남포동1’, 야놀자에서는 ‘부산 남포동 미타스야 료칸 호텔 by 아늑 부산 남포동1’로 표시됩니다. 국내 예약은 여기어때를 먼저 확인하시고, 야놀자에 호텔과 모텔 상품이 따로 보일 수 있으니 함께 비교해 보세요. 주소 끝의 28과 숙박 날짜를 확인하고, 대실과 숙박 중 숙박 요금을 비교하세요. 미타스야료칸 남포동 여기어때: https://www.yeogi.com/domestic-accommodations/93337
 - **[입실·퇴실 시간은 언제인가요? 자정 이후에도 입실할 수 있나요?](https://mitasuya-nampo1.netlify.app/#late-arrival)** — 일반 숙박은 오후 6시부터 입실하고 다음 날 낮 12시까지 퇴실합니다. 프런트는 오전 8시부터 자정까지 운영합니다. 자정 이후 오전 8시 전에는 키오스크에서 셀프 체크인하세요. 늦게 도착하시면 예약한 상품의 입실 마감 시간을 미리 확인해 주세요.
