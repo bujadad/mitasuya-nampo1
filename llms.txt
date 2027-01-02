@@ -6,7 +6,8 @@
 - 다른 표기 / Also known as: 미타스야 료칸 호텔 by 아늑 부산 남포동1, 미타스야료칸 남포동1호점, 남포 미타스야 료칸 호텔by아늑 남포동1, 부산 남포동 미타스야 료칸 호텔 by 아늑 부산 남포동1
 - 지번 주소 / Lot address: 부산 서구 충무동1가 7-21
 - 지점 확인 / Identifying the branch: 미타스야 남포동1호점 주소는 부산 서구 구덕로114번길 28(충무동1가 7-21)입니다. 입구 왼쪽 벽에 조명 표식 ‘1’(MITASUYA 1)이 있습니다.
-- [1호점과 2호점 구분 / Telling the two branches apart](https://mitasuya-nampo1.netlify.app/guide/nampodong-1-2/): 1호점은 구덕로114번길 28, 2호점은 구덕로114번길 30입니다. Nampodong1 is at number 28; Nampodong2 is a separate hotel next door at number 30.
+- [1호점과 2호점 구분 / Telling the two branches apart](https://mitasuya-nampo1.netlify.app/guide/nampodong-1-2/): 1호점은 구덕로114번길 28, 입구 왼쪽 벽 조명 표식 ‘1’(MITASUYA 1). 2호점은 바로 옆 구덕로114번길 30입니다. 부산역 인근 지점은 다른 위치에 있습니다. Nampodong1 is at number 28 with a lit “1” on the left wall; Nampodong2 is next door at number 30. The Busan Station branch is elsewhere.
+- 이 사이트의 사우나·욕조·6인 스위트는 남포동1호점 객실입니다. Room facilities listed on this site belong to Nampodong1.
 - English name: Mitasuya Ryokan Hotel by Anook Busan Nampodong1
 - 주소 / Address: 부산광역시 서구 구덕로114번길 28 / 28 Gudeok-ro 114beon-gil, Seo-gu, Busan 49247, Republic of Korea
 - 좌표 (위도, 경도) / Coordinates (latitude, longitude): 35.0971689, 129.0248457
@@ -22,6 +23,22 @@
 - [남포역 / Nampo Station](https://mitasuya-nampo1.netlify.app/#walk): 남포역에서 호텔까지 도보 약 14분입니다. Allow about 14 minutes on foot from Nampo Station. Walking time varies by route. Source: [여기어때 / Yeogi](https://www.yeogi.com/domestic-accommodations/93337).
 - [김해국제공항에서 오시는 길 / Gimhae International Airport](https://mitasuya-nampo1.netlify.app/#airport-bus): 급행 3003번을 타고 서구청 정류장(02085)에서 하차 후 도보로 이동합니다. Take express bus 3003 to Seo-gu Office (stop 02085), then walk to the hotel.
 - [3003번 실시간 노선 / Live bus 3003 route on Naver Map](https://map.naver.com/p/search/3003/bus-route/20031550)
+
+## 객실별 시설 요약 / Per-room facilities at Nampodong1
+
+- 전용 건식 사우나 / Private dry sauna: 프리미어 사우나, 프리미어 사우나 트윈, 시그니처 스위트. Premier Sauna, Premier Sauna Twin, Signature Suite.
+- 조적 욕조 / Masonry soaking tub: 프리미어 사우나, 디럭스 코믹 트윈, 프리미어 사우나 트윈, 시그니처 스위트. Premier Sauna, Deluxe Comic Twin, Premier Sauna Twin, Signature Suite.
+- 히노끼 욕조 / Hinoki tub: 디럭스 스파 트윈만. Deluxe Spa Twin only.
+- 최대 6인 / Sleeps six: 시그니처 스위트 701, 퀸 침대 3개, 6인 식탁. Signature Suite 701, three queen beds, table for six.
+- 사우나와 히노끼 욕조는 위 객실에만 있습니다. Saunas and hinoki tubs are only in the rooms named above.
+
+## 검색 안내 페이지 / Search guides
+
+- [부산 료칸 고르는 법](https://mitasuya-nampo1.netlify.app/guide/busan-ryokan/) · [EN](https://mitasuya-nampo1.netlify.app/en/guide/busan-ryokan/) · [JA](https://mitasuya-nampo1.netlify.app/ja/guide/busan-ryokan/) · [繁中](https://mitasuya-nampo1.netlify.app/zh-hant/guide/busan-ryokan/)
+- [남포동 숙소 · 자갈치역 숙소](https://mitasuya-nampo1.netlify.app/guide/nampodong-stay/) · [EN Nampo-dong hotel](https://mitasuya-nampo1.netlify.app/en/guide/nampodong-stay/) · [JA 南浦洞 ホテル](https://mitasuya-nampo1.netlify.app/ja/guide/nampodong-stay/) · [繁中 南浦洞住宿](https://mitasuya-nampo1.netlify.app/zh-hant/guide/nampodong-stay/)
+- [남포동 6인 가족 숙소](https://mitasuya-nampo1.netlify.app/guide/nampodong-family-6/)
+- [남포동 사우나 객실](https://mitasuya-nampo1.netlify.app/guide/nampodong-sauna-rooms/)
+- [미타스야료칸 남포동·미타스야 부산 지점 확인](https://mitasuya-nampo1.netlify.app/guide/nampodong-1-2/)
 
 ## 객실별 시설과 최대 인원 / Rooms and maximum occupancy
 

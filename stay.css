@@ -277,3 +277,17 @@ nav.room-siblings p{margin:18px 0 0}
 .branch-faq h2{font:500 clamp(1.45rem,2.1vw,2.1rem)/1.45 var(--ser);letter-spacing:-.04em}
 .branch-faq h3{font-size:1.1rem;line-height:1.6;margin-top:1.6rem}
 .branch-faq p{color:#514d45;max-width:68ch;margin-top:.35rem}
+/* Search landing guides */
+.guide-table{margin-top:clamp(24px,3.4vw,44px)}
+.guide-table caption{text-align:left;color:#6b533f;font-size:.94rem;line-height:1.55;padding-bottom:.75rem}
+.guide-related{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;margin:1.4rem 0 0}
+.guide-related a{display:inline-flex;align-items:center;min-height:44px;color:#74461f;text-decoration:underline;text-underline-offset:5px;font-weight:550}
+#stay-guides{border-bottom:1px solid var(--rule)}
+#stay-guides h2{margin-bottom:18px}
+#stay-guides .guide-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 36px;margin-top:8px}
+#stay-guides .guide-list a{display:block;padding:16px 0;border-top:1px solid var(--rule)}
+#stay-guides .guide-list strong{display:block;font:500 1.25rem/1.4 var(--ser);margin-bottom:6px}
+#stay-guides .guide-list span{color:#514e47;font-size:.98rem;line-height:1.65}
+@media(max-width:760px){#stay-guides .guide-list{grid-template-columns:1fr}}
+nav.site-map{grid-template-columns:1.2fr 1fr .9fr}
+@media(max-width:760px){nav.site-map{grid-template-columns:1fr}}
